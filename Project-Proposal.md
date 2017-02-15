@@ -3,6 +3,7 @@
 To create a more engaging environment for students to learn Health Informatics Principles; in conjunction with McMaster University our aim will be to produce a framework and working application for the gamification of the program. To produce an interesting presentation of the program, we would like to present a method of delivery that would improve the interest and interaction between the courses and students.
  
 •	Literature Review
+There has been an increased interest in the term "gamification" over the past several years. This recent term presents the opportunity to make certain aspects of a system fun and more interactive with its users. This would allow for more interaction between the teachers (Game Masters) and Students. With the teachers at the forefront of the courses, they would be capable of changing the framework with something that they believe would better suit their needs for their teaching methods. 
 
 •	Project Proposal
 
