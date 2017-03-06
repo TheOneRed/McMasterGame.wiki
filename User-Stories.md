@@ -1,6 +1,7 @@
 |User Story |Acceptance Test|Task|
 |----------- | ----------------| ----------------|
-|User can register on the website|Test with new login, Test with a login already used | Registration web-form,  Registration routes (get/post) in controller,  User table in database |
+|Story 1: 
+User can register on the website|Test with new login, Test with a login already used | Registration web-form,  Registration routes (get/post) in controller,  User table in database |
 |User can login on the website|Test with correct login and password, Test with incorrect login, Test with incorrect password | Log in web-form, Login routes (get/post) in controller, User table in database |
 |User can reset password| Test with correct email, Test with non-existing email|Email reset web-form, Email reset routes (get/post) in controller, User table in database |
 |Admin can create new quest (Assignment)| Test creation of new quest, Test creating of the quest already exists | Quest creation web-form, Quest creation routes in controller, Quest table in database |
