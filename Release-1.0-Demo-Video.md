@@ -1,3 +1,3 @@
-# Release 1.0 Demo Video (Hosted on Google Drive)
+# Release 1.0 Demo Video (Hosted on Youtube)
 
-[Demo Video](https://drive.google.com/file/d/0B2LdTKFM_KMWSmJqM2FlNWswZ3c/view)
+[Demo Video Link](https://youtu.be/agR-vlF2tlg)
